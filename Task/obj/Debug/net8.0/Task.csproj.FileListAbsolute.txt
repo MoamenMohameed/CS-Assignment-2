@@ -1,0 +1,14 @@
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\bin\Debug\net8.0\Task.exe
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\bin\Debug\net8.0\Task.deps.json
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\bin\Debug\net8.0\Task.runtimeconfig.json
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\bin\Debug\net8.0\Task.dll
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\bin\Debug\net8.0\Task.pdb
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.AssemblyInfoInputs.cache
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.AssemblyInfo.cs
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.csproj.CoreCompileInputs.cache
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.dll
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\refint\Task.dll
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.pdb
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\Task.genruntimeconfig.cache
+E:\Route\02 C# Basics\Task-03\CS-Assignment-2\Task\obj\Debug\net8.0\ref\Task.dll
